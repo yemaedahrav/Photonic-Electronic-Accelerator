@@ -1,0 +1,4 @@
+/exp/frankfurt_000000_002196
+/exp/frankfurt_000001_073464
+/exp/munster_000091_000019
+/exp/lindau_000035_000019

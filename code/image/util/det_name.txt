@@ -1,0 +1,4 @@
+/exp/munster_000082_000019
+/exp/frankfurt_000001_061763
+/exp/frankfurt_000001_013710
+/exp/frankfurt_000000_017228
