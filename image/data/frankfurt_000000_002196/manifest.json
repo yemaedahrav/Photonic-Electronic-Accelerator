@@ -1,0 +1,457 @@
+{
+  "im_gray": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_gray.png"
+    ],
+    "display": "original uint8"
+  },
+  "edge_best": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "edge_3": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_3.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_edge_best": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_edge_3": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_edge_3.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_im": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_im.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_loc_im": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_loc_im.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_edge_best": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_edge3": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_edge3.png"
+    ],
+    "display": "original uint8"
+  },
+  "im_gray_en": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_gray_en.png"
+    ],
+    "display": "original uint8"
+  },
+  "train_id": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "train_id.png"
+    ],
+    "display": "original uint8 channels interpreted as RGB"
+  },
+  "bbox1": {
+    "shape": [
+      8
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox1.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 21,
+        "y1": 146,
+        "x2": 43,
+        "y2": 162,
+        "confidence": 0.7626917362213135,
+        "class_id": 2
+      },
+      {
+        "x1": 100,
+        "y1": 141,
+        "x2": 127,
+        "y2": 177,
+        "confidence": 0.7117748856544495,
+        "class_id": 2
+      },
+      {
+        "x1": 87,
+        "y1": 142,
+        "x2": 107,
+        "y2": 173,
+        "confidence": 0.6857395172119141,
+        "class_id": 2
+      },
+      {
+        "x1": 55,
+        "y1": 147,
+        "x2": 70,
+        "y2": 165,
+        "confidence": 0.6714649200439453,
+        "class_id": 2
+      },
+      {
+        "x1": 120,
+        "y1": 74,
+        "x2": 399,
+        "y2": 210,
+        "confidence": 0.6367796063423157,
+        "class_id": 7
+      },
+      {
+        "x1": 64,
+        "y1": 141,
+        "x2": 95,
+        "y2": 168,
+        "confidence": 0.6038028001785278,
+        "class_id": 2
+      },
+      {
+        "x1": 285,
+        "y1": 108,
+        "x2": 306,
+        "y2": 126,
+        "confidence": 0.41961726546287537,
+        "class_id": 0
+      },
+      {
+        "x1": 241,
+        "y1": 92,
+        "x2": 265,
+        "y2": 130,
+        "confidence": 0.398127943277359,
+        "class_id": 0
+      }
+    ]
+  },
+  "bbox2": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox2.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 14,
+        "y1": 146,
+        "x2": 42,
+        "y2": 163
+      },
+      {
+        "x1": 0,
+        "y1": 146,
+        "x2": 10,
+        "y2": 163
+      },
+      {
+        "x1": 59,
+        "y1": 73,
+        "x2": 400,
+        "y2": 211
+      }
+    ]
+  },
+  "lab_ins": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_ins.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 101.0
+  },
+  "lab_id": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_id.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 1.0,
+    "max": 26.0
+  },
+  "lab_person": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 0.0
+  },
+  "lab_car": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_car.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 2.0
+  },
+  "lab_person_car": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person_car.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 1.0
+  },
+  "lab_person_car_multiID": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person_car_multiID.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 2.0
+  },
+  "bbox_person": {
+    "shape": [
+      0
+    ],
+    "dtype": "float64",
+    "files": [
+      "bbox_person.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": []
+  },
+  "bbox_car": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_car.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 14,
+        "y1": 146,
+        "x2": 42,
+        "y2": 163
+      },
+      {
+        "x1": 0,
+        "y1": 146,
+        "x2": 10,
+        "y2": 163
+      },
+      {
+        "x1": 44,
+        "y1": 73,
+        "x2": 400,
+        "y2": 212
+      }
+    ]
+  },
+  "bbox_person_car": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_person_car.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 14,
+        "y1": 146,
+        "x2": 42,
+        "y2": 163
+      },
+      {
+        "x1": 0,
+        "y1": 146,
+        "x2": 10,
+        "y2": 163
+      },
+      {
+        "x1": 44,
+        "y1": 73,
+        "x2": 400,
+        "y2": 212
+      }
+    ]
+  },
+  "name": {
+    "shape": [],
+    "dtype": "<U39",
+    "files": [
+      "name.png"
+    ],
+    "display": "text",
+    "value": "frankfurt_000000_002196_leftImg8bit.png"
+  },
+  "bbox_new": {
+    "shape": [
+      2,
+      4
+    ],
+    "dtype": "int64",
+    "files": [
+      "bbox_new.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      [
+        118,
+        69,
+        400,
+        211
+      ],
+      [
+        20,
+        140,
+        115,
+        178
+      ]
+    ]
+  },
+  "im_rgb": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_rgb.png"
+    ],
+    "display": "original uint8 channels interpreted as RGB"
+  },
+  "depth_raw": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "float32",
+    "files": [
+      "depth_raw.png"
+    ],
+    "display": "viridis, independently scaled with colorbar",
+    "min": 3.9129676818847656,
+    "max": 425.9844055175781
+  },
+  "depth_model": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "float32",
+    "files": [
+      "depth_model.png"
+    ],
+    "display": "viridis, independently scaled with colorbar",
+    "min": 4.728660583496094,
+    "max": 356.05120849609375
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "im_gray": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_gray.png"
+    ],
+    "display": "original uint8"
+  },
+  "edge_best": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "edge_3": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_3.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_edge_best": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_edge_3": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_edge_3.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_im": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_im.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_loc_im": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_loc_im.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_edge_best": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_edge3": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_edge3.png"
+    ],
+    "display": "original uint8"
+  },
+  "im_gray_en": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_gray_en.png"
+    ],
+    "display": "original uint8"
+  },
+  "train_id": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "train_id.png"
+    ],
+    "display": "original uint8 channels interpreted as RGB"
+  },
+  "bbox1": {
+    "shape": [
+      8
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox1.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 271,
+        "y1": 139,
+        "x2": 385,
+        "y2": 237,
+        "confidence": 0.8804252743721008,
+        "class_id": 2
+      },
+      {
+        "x1": 345,
+        "y1": 138,
+        "x2": 400,
+        "y2": 298,
+        "confidence": 0.8558402061462402,
+        "class_id": 2
+      },
+      {
+        "x1": 73,
+        "y1": 147,
+        "x2": 104,
+        "y2": 199,
+        "confidence": 0.7675704956054688,
+        "class_id": 2
+      },
+      {
+        "x1": 0,
+        "y1": 142,
+        "x2": 41,
+        "y2": 245,
+        "confidence": 0.6704465746879578,
+        "class_id": 2
+      },
+      {
+        "x1": 3,
+        "y1": 121,
+        "x2": 76,
+        "y2": 219,
+        "confidence": 0.5955917239189148,
+        "class_id": 7
+      },
+      {
+        "x1": 255,
+        "y1": 137,
+        "x2": 311,
+        "y2": 214,
+        "confidence": 0.5750123262405396,
+        "class_id": 2
+      },
+      {
+        "x1": 225,
+        "y1": 126,
+        "x2": 313,
+        "y2": 207,
+        "confidence": 0.5726113319396973,
+        "class_id": 7
+      },
+      {
+        "x1": 71,
+        "y1": 146,
+        "x2": 83,
+        "y2": 165,
+        "confidence": 0.2709333896636963,
+        "class_id": 0
+      }
+    ]
+  },
+  "bbox2": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox2.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 133,
+        "y1": 155,
+        "x2": 170,
+        "y2": 179
+      },
+      {
+        "x1": 206,
+        "y1": 126,
+        "x2": 400,
+        "y2": 302
+      },
+      {
+        "x1": 0,
+        "y1": 123,
+        "x2": 101,
+        "y2": 246
+      }
+    ]
+  },
+  "lab_ins": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_ins.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 128.0
+  },
+  "lab_id": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_id.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 1.0,
+    "max": 33.0
+  },
+  "lab_person": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 0.0
+  },
+  "lab_car": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_car.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 2.0
+  },
+  "lab_person_car": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person_car.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 1.0
+  },
+  "lab_person_car_multiID": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person_car_multiID.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 2.0
+  },
+  "bbox_person": {
+    "shape": [
+      0
+    ],
+    "dtype": "float64",
+    "files": [
+      "bbox_person.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": []
+  },
+  "bbox_car": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_car.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 133,
+        "y1": 155,
+        "x2": 170,
+        "y2": 180
+      },
+      {
+        "x1": 206,
+        "y1": 126,
+        "x2": 400,
+        "y2": 302
+      },
+      {
+        "x1": 0,
+        "y1": 123,
+        "x2": 101,
+        "y2": 247
+      }
+    ]
+  },
+  "bbox_person_car": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_person_car.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 133,
+        "y1": 155,
+        "x2": 170,
+        "y2": 180
+      },
+      {
+        "x1": 206,
+        "y1": 126,
+        "x2": 400,
+        "y2": 302
+      },
+      {
+        "x1": 0,
+        "y1": 123,
+        "x2": 101,
+        "y2": 247
+      }
+    ]
+  },
+  "name": {
+    "shape": [],
+    "dtype": "<U37",
+    "files": [
+      "name.png"
+    ],
+    "display": "text",
+    "value": "munster_000082_000019_leftImg8bit.png"
+  },
+  "bbox_new": {
+    "shape": [
+      2,
+      4
+    ],
+    "dtype": "int64",
+    "files": [
+      "bbox_new.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      [
+        1,
+        117,
+        101,
+        249
+      ],
+      [
+        217,
+        123,
+        400,
+        291
+      ]
+    ]
+  },
+  "im_rgb": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_rgb.png"
+    ],
+    "display": "original uint8 channels interpreted as RGB"
+  },
+  "depth_raw": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "float32",
+    "files": [
+      "depth_raw.png"
+    ],
+    "display": "viridis, independently scaled with colorbar",
+    "min": 5.395279407501221,
+    "max": 259.4280090332031
+  },
+  "depth_model": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "float32",
+    "files": [
+      "depth_model.png"
+    ],
+    "display": "viridis, independently scaled with colorbar",
+    "min": 5.481134414672852,
+    "max": 85.44879150390625
+  }
+}

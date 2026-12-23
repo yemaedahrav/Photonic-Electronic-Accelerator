@@ -1,0 +1,88 @@
+{
+  "im_color": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_color.png"
+    ],
+    "display": "original uint8 BGR converted to RGB",
+    "derived_files": [
+      "im_gray_derived.png"
+    ]
+  },
+  "clslabel": {
+    "shape": [],
+    "dtype": "int64",
+    "files": [
+      "clslabel.png"
+    ],
+    "display": "text",
+    "value": 79
+  },
+  "im_salience": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_salience.png"
+    ],
+    "display": "original uint8"
+  },
+  "loc_5": {
+    "shape": [
+      720,
+      720,
+      5
+    ],
+    "dtype": "uint8",
+    "files": [
+      "loc_5_frame_01.png",
+      "loc_5_frame_02.png",
+      "loc_5_frame_03.png",
+      "loc_5_frame_04.png",
+      "loc_5_frame_05.png"
+    ],
+    "display": "original uint8",
+    "frame_indexing": "one-based; array axis 2"
+  },
+  "glb_5": {
+    "shape": [
+      720,
+      720,
+      5
+    ],
+    "dtype": "uint8",
+    "files": [
+      "glb_5_frame_01.png",
+      "glb_5_frame_02.png",
+      "glb_5_frame_03.png",
+      "glb_5_frame_04.png",
+      "glb_5_frame_05.png"
+    ],
+    "display": "original uint8",
+    "frame_indexing": "one-based; array axis 2"
+  },
+  "edge_5": {
+    "shape": [
+      720,
+      720,
+      5
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_5_frame_01.png",
+      "edge_5_frame_02.png",
+      "edge_5_frame_03.png",
+      "edge_5_frame_04.png",
+      "edge_5_frame_05.png"
+    ],
+    "display": "original uint8",
+    "frame_indexing": "one-based; array axis 2"
+  }
+}

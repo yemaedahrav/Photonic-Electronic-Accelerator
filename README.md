@@ -122,6 +122,43 @@ Each module will output its results in the terminal or store results in the corr
 
 ---
 
+### Visualize the supplied data
+
+With the Python dependencies installed, run from the project root:
+
+```bash
+python image/data/npz_to_png.py
+python video/data/npz_to_png.py
+```
+
+Each archive gets a same-named folder inside its data directory. Image planes are
+saved as PNGs; video feature stacks are split into one-based frame PNGs. Bounding
+boxes are numbered on the RGB image, and scalar labels are rendered as text.
+Video color frames are converted from BGR to RGB and also saved as derived
+grayscale images.
+Each folder's `manifest.json` maps every archive key to its PNGs and records
+array shapes, types, and display scaling. Depth images have individual colorbars;
+integer label maps are individually scaled for visibility. Colors and contrast
+are visualizations, not replacements for the original numerical arrays.
+
+The image archives contain pickled bounding-box objects. Only convert trusted
+archives: loading a malicious pickle can execute code. Inference entry points
+stage only `.npz` files so the visualization folders and scripts are not treated
+as inputs.
+
+To compare the available grayscale input and measured local/global captures:
+
+```bash
+python image/feature_grid.py image/data/frankfurt_000001_069633.npz image/data/frankfurt_000001_013710.npz -o image/frankfurt_feature_grid.png
+```
+
+The grid preserves native pixel sizes and uses the same 0-255 grayscale scale;
+it does not align or calibrate the images. Baselines and wave simulations are
+not included because their alignment, calibration, and simulation inputs are
+not provided.
+
+---
+
 ## 📄 License
 
 This project is open source and released under the **MIT License**.

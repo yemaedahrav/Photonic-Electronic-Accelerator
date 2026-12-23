@@ -1,0 +1,512 @@
+{
+  "im_gray": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_gray.png"
+    ],
+    "display": "original uint8"
+  },
+  "edge_best": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "edge_3": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "edge_3.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_edge_best": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_edge_3": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_edge_3.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_im": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_im.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_loc_im": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_loc_im.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_edge_best": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_edge_best.png"
+    ],
+    "display": "original uint8"
+  },
+  "cap_glb_edge3": {
+    "shape": [
+      720,
+      720,
+      1
+    ],
+    "dtype": "uint8",
+    "files": [
+      "cap_glb_edge3.png"
+    ],
+    "display": "original uint8"
+  },
+  "im_gray_en": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_gray_en.png"
+    ],
+    "display": "original uint8"
+  },
+  "train_id": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "train_id.png"
+    ],
+    "display": "original uint8 channels interpreted as RGB"
+  },
+  "bbox1": {
+    "shape": [
+      14
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox1.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 120,
+        "y1": 119,
+        "x2": 201,
+        "y2": 184,
+        "confidence": 0.9195887446403503,
+        "class_id": 2
+      },
+      {
+        "x1": 80,
+        "y1": 126,
+        "x2": 104,
+        "y2": 146,
+        "confidence": 0.8094392418861389,
+        "class_id": 2
+      },
+      {
+        "x1": 247,
+        "y1": 123,
+        "x2": 290,
+        "y2": 177,
+        "confidence": 0.6838380694389343,
+        "class_id": 2
+      },
+      {
+        "x1": 0,
+        "y1": 106,
+        "x2": 71,
+        "y2": 151,
+        "confidence": 0.6583120822906494,
+        "class_id": 7
+      },
+      {
+        "x1": 212,
+        "y1": 126,
+        "x2": 235,
+        "y2": 155,
+        "confidence": 0.6403667330741882,
+        "class_id": 2
+      },
+      {
+        "x1": 221,
+        "y1": 128,
+        "x2": 248,
+        "y2": 162,
+        "confidence": 0.6095885038375854,
+        "class_id": 2
+      },
+      {
+        "x1": 325,
+        "y1": 127,
+        "x2": 353,
+        "y2": 204,
+        "confidence": 0.5808873176574707,
+        "class_id": 0
+      },
+      {
+        "x1": 0,
+        "y1": 127,
+        "x2": 29,
+        "y2": 157,
+        "confidence": 0.5756286382675171,
+        "class_id": 2
+      },
+      {
+        "x1": 203,
+        "y1": 127,
+        "x2": 218,
+        "y2": 150,
+        "confidence": 0.5382672548294067,
+        "class_id": 2
+      },
+      {
+        "x1": 240,
+        "y1": 121,
+        "x2": 268,
+        "y2": 173,
+        "confidence": 0.4869372844696045,
+        "class_id": 2
+      },
+      {
+        "x1": 234,
+        "y1": 129,
+        "x2": 252,
+        "y2": 170,
+        "confidence": 0.47769489884376526,
+        "class_id": 2
+      },
+      {
+        "x1": 257,
+        "y1": 123,
+        "x2": 325,
+        "y2": 196,
+        "confidence": 0.3025105595588684,
+        "class_id": 2
+      },
+      {
+        "x1": 191,
+        "y1": 128,
+        "x2": 205,
+        "y2": 146,
+        "confidence": 0.2812165319919586,
+        "class_id": 2
+      },
+      {
+        "x1": 101,
+        "y1": 127,
+        "x2": 117,
+        "y2": 142,
+        "confidence": 0.2616861164569855,
+        "class_id": 2
+      }
+    ]
+  },
+  "bbox2": {
+    "shape": [
+      2
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox2.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 0,
+        "y1": 107,
+        "x2": 78,
+        "y2": 156
+      },
+      {
+        "x1": 81,
+        "y1": 95,
+        "x2": 377,
+        "y2": 204
+      }
+    ]
+  },
+  "lab_ins": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_ins.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 101.0
+  },
+  "lab_id": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_id.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 26.0
+  },
+  "lab_person": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 1.0
+  },
+  "lab_car": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_car.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 2.0
+  },
+  "lab_person_car": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person_car.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 1.0
+  },
+  "lab_person_car_multiID": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "uint8",
+    "files": [
+      "lab_person_car_multiID.png"
+    ],
+    "display": "grayscale, independently scaled to 0-255",
+    "min": 0.0,
+    "max": 2.0
+  },
+  "bbox_person": {
+    "shape": [
+      2
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_person.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 127,
+        "y1": 126,
+        "x2": 133,
+        "y2": 137
+      },
+      {
+        "x1": 320,
+        "y1": 125,
+        "x2": 353,
+        "y2": 205
+      }
+    ]
+  },
+  "bbox_car": {
+    "shape": [
+      3
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_car.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 345,
+        "y1": 174,
+        "x2": 351,
+        "y2": 197
+      },
+      {
+        "x1": 0,
+        "y1": 108,
+        "x2": 78,
+        "y2": 157
+      },
+      {
+        "x1": 81,
+        "y1": 95,
+        "x2": 377,
+        "y2": 199
+      }
+    ]
+  },
+  "bbox_person_car": {
+    "shape": [
+      2
+    ],
+    "dtype": "object",
+    "files": [
+      "bbox_person_car.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      {
+        "x1": 0,
+        "y1": 108,
+        "x2": 78,
+        "y2": 157
+      },
+      {
+        "x1": 81,
+        "y1": 95,
+        "x2": 377,
+        "y2": 205
+      }
+    ]
+  },
+  "name": {
+    "shape": [],
+    "dtype": "<U39",
+    "files": [
+      "name.png"
+    ],
+    "display": "text",
+    "value": "frankfurt_000001_075296_leftImg8bit.png"
+  },
+  "bbox_new": {
+    "shape": [
+      3,
+      4
+    ],
+    "dtype": "int64",
+    "files": [
+      "bbox_new.png"
+    ],
+    "display": "numbered boxes over im_rgb",
+    "value": [
+      [
+        1,
+        105,
+        120,
+        162
+      ],
+      [
+        121,
+        115,
+        204,
+        189
+      ],
+      [
+        208,
+        92,
+        383,
+        199
+      ]
+    ]
+  },
+  "im_rgb": {
+    "shape": [
+      400,
+      400,
+      3
+    ],
+    "dtype": "uint8",
+    "files": [
+      "im_rgb.png"
+    ],
+    "display": "original uint8 channels interpreted as RGB"
+  },
+  "depth_raw": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "float32",
+    "files": [
+      "depth_raw.png"
+    ],
+    "display": "viridis, independently scaled with colorbar",
+    "min": 4.776216506958008,
+    "max": 425.9844055175781
+  },
+  "depth_model": {
+    "shape": [
+      400,
+      400
+    ],
+    "dtype": "float32",
+    "files": [
+      "depth_model.png"
+    ],
+    "display": "viridis, independently scaled with colorbar",
+    "min": 4.727932929992676,
+    "max": 496.2644348144531
+  }
+}
